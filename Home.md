@@ -1,0 +1,1 @@
+ Um software de disponibilidade com o intuito de ajudar empresas de médio/grande porte que tenham problemas em comunicação.
